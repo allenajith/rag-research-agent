@@ -1,0 +1,5 @@
+Vector databases store embeddings which represent text
+as numerical vectors.
+
+They allow fast similarity search which is essential
+for AI applications like semantic search and RAG systems.

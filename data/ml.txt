@@ -1,0 +1,4 @@
+Machine learning is a subset of artificial intelligence.
+
+It allows systems to learn patterns from data and make
+predictions or decisions without being explicitly programmed.

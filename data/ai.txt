@@ -1,0 +1,11 @@
+Artificial intelligence is a field of computer science that focuses
+on building systems capable of performing tasks that usually
+require human intelligence.
+
+Examples include language understanding, image recognition,
+and decision making.
+
+Large language models (LLMs) help developers write code by generating
+code snippets, explaining programming concepts, suggesting bug fixes,
+and assisting with documentation. Tools like GitHub Copilot use LLMs
+to autocomplete and generate code in real time.
