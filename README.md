@@ -54,6 +54,8 @@ pip install -r requirements.txt
 
 2. Start PostgreSQL with pgvector
 
+Note: The database credentials above are only for local development.
+
 Example Docker command:
 
 docker run -d \
