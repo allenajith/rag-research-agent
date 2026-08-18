@@ -1,0 +1,255 @@
+ENVIRONMENTAL IMPACT ASSESSMENT (EIA) – INDIA
+
+1. BASIC INFORMATION
+
+Full Form:
+Environmental Impact Assessment (EIA)
+
+Definition:
+Environmental Impact Assessment is a process used to identify, predict and evaluate the possible environmental impacts of a proposed project before the project is implemented.
+
+Main Objective:
+The main objective of EIA is to balance economic development with environmental protection by identifying environmental risks at the planning stage.
+
+
+2. EIA IN INDIA – IMPORTANT DATES
+
+1978–79:
+EIA was first introduced in India for selected river valley projects.
+
+1986:
+The Environment (Protection) Act, 1986 provided the major legal framework for environmental protection in India.
+
+1994:
+The first comprehensive EIA Notification was issued. It made environmental clearance mandatory for several categories of development projects.
+
+2006:
+The EIA Notification, 2006 replaced the 1994 notification and established the current major framework for environmental clearance.
+
+2010:
+The National Green Tribunal (NGT) was established to handle environmental disputes and strengthen environmental protection.
+
+
+3. MINISTRY RESPONSIBLE
+
+The Ministry responsible for environmental clearance at the central level is:
+
+Ministry of Environment, Forest and Climate Change (MoEFCC)
+
+The ministry is responsible for environmental policies, environmental protection and environmental clearance for projects falling under central jurisdiction.
+
+
+4. MAIN STAGES OF EIA
+
+The major stages of the EIA process are:
+
+1. Screening
+2. Scoping
+3. Preparation of Environmental Impact Assessment Report
+4. Public Consultation
+5. Appraisal
+6. Environmental Clearance
+7. Post-clearance Monitoring
+
+
+5. SCREENING
+
+Screening determines whether a proposed project requires a detailed EIA study.
+
+Projects are classified mainly into:
+
+Category A:
+Projects requiring appraisal at the central level.
+
+Category B:
+Projects generally appraised at the state level.
+
+Category B projects may be further classified into:
+
+B1:
+Requires detailed EIA study.
+
+B2:
+Generally does not require a detailed EIA study.
+
+
+6. SCOPING
+
+Scoping identifies the important environmental issues that need to be studied.
+
+It determines the Terms of Reference (ToR) for the EIA study.
+
+Areas that may be considered include:
+
+- Air quality
+- Water resources
+- Soil
+- Noise
+- Biodiversity
+- Forests
+- Wildlife
+- Human health
+- Socio-economic conditions
+
+
+7. PUBLIC CONSULTATION
+
+Public consultation gives affected people and other stakeholders an opportunity to express their concerns about a proposed project.
+
+It is important because local communities may have information about environmental and social impacts that may not be identified by the project developer alone.
+
+
+8. ENVIRONMENTAL IMPACTS STUDIED
+
+EIA can assess impacts such as:
+
+- Air pollution
+- Water pollution
+- Soil degradation
+- Noise pollution
+- Deforestation
+- Loss of biodiversity
+- Wildlife disturbance
+- Waste generation
+- Climate change
+- Groundwater depletion
+- Land degradation
+- Displacement of communities
+- Effects on human health
+
+
+9. PROJECTS THAT MAY REQUIRE EIA
+
+Examples include:
+
+- Mining projects
+- Thermal power plants
+- Hydroelectric projects
+- Large industrial projects
+- Infrastructure projects
+- Highways
+- Airports
+- Ports
+- Large construction projects
+- River valley projects
+- Certain chemical and manufacturing industries
+
+
+10. IMPORTANCE OF EIA
+
+EIA is important because it:
+
+- Identifies environmental risks before project implementation.
+- Helps prevent irreversible environmental damage.
+- Supports sustainable development.
+- Helps decision-makers make informed decisions.
+- Provides opportunities for public participation.
+- Helps protect forests, wildlife and biodiversity.
+- Identifies possible health and social impacts.
+- Allows environmental mitigation measures to be planned in advance.
+
+
+11. ADVANTAGES OF EIA
+
+1. Prevents or reduces environmental damage.
+2. Promotes sustainable development.
+3. Improves project planning.
+4. Helps identify environmental risks early.
+5. Encourages public participation.
+6. Helps protect natural resources.
+7. Provides scientific information for decision-making.
+8. Can reduce long-term environmental and economic costs.
+
+
+12. LIMITATIONS OF EIA
+
+- Quality of EIA reports can vary.
+- Lack of reliable environmental data can affect assessment.
+- Public participation may not always be effective.
+- Monitoring after environmental clearance can be challenging.
+- Delays can occur during the clearance process.
+- Cumulative impacts of multiple projects may not always be adequately considered.
+- Conflicts can arise between economic development and environmental protection.
+
+
+13. EIA AND SUSTAINABLE DEVELOPMENT
+
+EIA is an important tool for sustainable development.
+
+It attempts to ensure that development projects do not cause unacceptable environmental damage.
+
+The basic idea is:
+
+ECONOMIC DEVELOPMENT
+        +
+ENVIRONMENTAL PROTECTION
+        +
+SOCIAL WELL-BEING
+        =
+SUSTAINABLE DEVELOPMENT
+
+
+14. SIMPLE EXAMPLE
+
+Suppose a company wants to construct a large industrial plant.
+
+Before construction, an EIA may study:
+
+- How much air pollution will be produced?
+- How much water will the plant consume?
+- Will wastewater pollute nearby rivers?
+- Will forests need to be cleared?
+- Will local wildlife be affected?
+- Will nearby communities be displaced?
+- How much waste will be generated?
+- What measures can reduce these impacts?
+
+Based on the assessment, authorities can decide whether the project should receive environmental clearance and what conditions should be imposed.
+
+
+15. IMPORTANT POINT TO REMEMBER
+
+EIA is a PREVENTIVE environmental management tool.
+
+It does not simply deal with pollution after it occurs.
+
+Instead, it attempts to:
+
+PREDICT → ASSESS → MITIGATE → MONITOR
+
+environmental impacts before and during project implementation.
+
+
+16. KEY EIA TERMS
+
+EIA:
+Environmental Impact Assessment
+
+EMP:
+Environmental Management Plan
+
+EC:
+Environmental Clearance
+
+MoEFCC:
+Ministry of Environment, Forest and Climate Change
+
+SEIAA:
+State Environment Impact Assessment Authority
+
+EAC:
+Expert Appraisal Committee
+
+SEAC:
+State Expert Appraisal Committee
+
+NGT:
+National Green Tribunal
+
+ToR:
+Terms of Reference
+
+
+17. SHORT CONCLUSION
+
+Environmental Impact Assessment is an important mechanism for protecting the environment while allowing economic and infrastructural development. By identifying potential environmental and social impacts before a project begins, EIA helps authorities and project developers take appropriate preventive and mitigation measures. In India, the EIA Notification of 2006 forms the major framework for the environmental clearance process.

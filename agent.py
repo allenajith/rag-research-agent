@@ -52,29 +52,15 @@ def generate_answer(query, docs):
     """
 
     response = ollama.chat(
-        model="mistral",
+        model="mistral:latest",
         messages=[{"role": "user", "content": prompt}]
     )
 
     return response["message"]["content"]
 
+def ask_question(query):
+    embedding = get_embedding(query).tolist()
+    docs = search_documents(embedding)
+    answer = generate_answer(query, docs)
+    return answer
 
-query = input("Ask a question: ")
-
-embedding = get_embedding(query).tolist()
-
-docs = search_documents(embedding)
-
-print("\n------------------------")
-print("Retrieved Documents:")
-print("------------------------")
-
-for content, distance in docs:
-    print(distance,":", content)
-
-doc_texts = [doc[0] for doc in docs[:3]] # Extract just the content from the results
-
-answer = generate_answer(query, docs)
-
-print("\nAnswer:")
-print(answer)

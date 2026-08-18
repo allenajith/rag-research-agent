@@ -11,28 +11,26 @@ def chunk_text(text, chunk_size=80):
         chunks.append(chunk)
     return chunks
 
-conn = psycopg.connect(
-    host = "localhost",
-    port = 5432,
-    dbname = "ai_db",
-    user = "ai_user",
-    password = "ai_pass"
-)
-cur = conn.cursor()
+def ingest_documents():
+    conn = psycopg.connect(
+        host = "localhost",
+        port = 5432,
+        dbname = "ai_db",
+        user = "ai_user",
+        password = "ai_pass"
+    )
+    cur = conn.cursor()
 
-for filename in os.listdir(DATA_FOLDER):
-    filepath = os.path.join(DATA_FOLDER, filename)
-    with open(filepath, "r", encoding = "utf-8") as f:
-        text = f.read()
-        chunks = chunk_text(text)
-        for chunk in chunks:
-            embedding = get_embedding(chunk).tolist() 
-            cur.execute(
-                "INSERT INTO documents(content,embedding) values(%s, %s)",(chunk,embedding)
-            )
-        print("Inserted chunk from: ",filename)
-conn.commit()
-cur.close()
-conn.close()
-
-print("All documents inserted successfully.")
+    for filename in os.listdir(DATA_FOLDER):
+        filepath = os.path.join(DATA_FOLDER, filename)
+        with open(filepath, "r", encoding = "utf-8") as f:
+            text = f.read()
+            chunks = chunk_text(text)
+            for chunk in chunks:
+                embedding = get_embedding(chunk).tolist() 
+                cur.execute(
+                    "INSERT INTO documents(content,embedding) values(%s, %s)",(chunk,embedding)
+                )
+    conn.commit()
+    cur.close()
+    conn.close()
